@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #f4f1e8;
+  --surface: #fffaf2;
+  --surface-strong: #f8efdf;
+  --text: #1f2530;
+  --muted: #5b6472;
+  --line: #d5c9b8;
+  --primary: #0e7a76;
+  --primary-soft: #d5ece8;
+  --accent: #d1652a;
+  --accent-soft: #f8e3d6;
+  --shadow: 0 14px 40px -24px rgb(24 37 52 / 45%);
+
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-body: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+
+  --max-width: 1100px;
+  --radius-lg: 1.25rem;
+  --radius-md: 0.9rem;
+  --radius-sm: 0.65rem;
+  --space-2xs: 0.4rem;
+  --space-xs: 0.7rem;
+  --space-sm: 1rem;
+  --space-md: 1.4rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+
+  --text-xl: clamp(2.1rem, 4vw, 3.8rem);
+  --text-lg: clamp(1.4rem, 2.4vw, 2rem);
+  --text-md: clamp(1rem, 1.4vw, 1.1rem);
+}
+
+html[data-theme='dark'] {
+  --bg: #131a21;
+  --surface: #1c2530;
+  --surface-strong: #23303d;
+  --text: #f5efe5;
+  --muted: #a8b5c4;
+  --line: #324152;
+  --primary: #57c3bc;
+  --primary-soft: rgb(87 195 188 / 18%);
+  --accent: #f1a15f;
+  --accent-soft: rgb(241 161 95 / 18%);
+  --shadow: 0 14px 40px -24px rgb(0 0 0 / 70%);
+}
